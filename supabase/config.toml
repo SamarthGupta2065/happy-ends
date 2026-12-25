@@ -1,0 +1,3 @@
+[functions.stationery-ai]
+verify_jwt = true
+entrypoint = "./functions/stationery-ai/index.ts"
